@@ -1,0 +1,6 @@
+"hospital name"~"country"~ "location"
+"Medanta (Gurugram),
+"Apollo Hospitals (various cities),
+"Fortis (Gurugram/Delhi),
+"Max Healthcare (Delhi)", 
+"Kokilaben Dhirubhai Ambani Hospital (Mumbai) "
